@@ -23,7 +23,7 @@ metadata:
 spec:
   workspace: uom-antimicrobial-workspace
   username: "amani.albalushi@lthtr.nhs.uk"
-  expires: "2026-12-31"
+  expires: "2027-12-31"
 ---
 apiVersion: xlscsde.nhs.uk/v1
 kind: AnalyticsWorkspaceBinding
@@ -32,7 +32,7 @@ metadata:
 spec:
   workspace: uom-antimicrobial-workspace
   username: "yuqi.wang@lthtr.nhs.uk"
-  expires: "2026-12-31"
+  expires: "2027-12-31"
 ---
 apiVersion: xlscsde.nhs.uk/v1
 kind: AnalyticsWorkspaceBinding
