@@ -28,6 +28,7 @@ resources:
   - zuber-ismail.yaml
   - mark-singleton.yaml
   - warnes-gobalakrishnan.yaml
+  - ross-prestwich.yaml
 
 patches:
   - path: _workspace-patch.yaml
